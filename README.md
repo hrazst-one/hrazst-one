@@ -1,62 +1,96 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=30&duration=3500&pause=800&color=00E5FF&center=true&vCenter=true&width=320&lines=INFINITI" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=32&duration=3500&pause=900&color=00BFFF&center=true&vCenter=true&width=500&lines=hrazst-one;IT+Infrastructure;System+Administration;Computer+Networking" alt="Profile header" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-System_Administration-0D1117?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Networking-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Interest-Cybersecurity-0D1117?style=for-the-badge" />
 </p>
 
 ---
 
-## About
+## About Me
 
-CTF player from Indonesia. Pwn first — reversing, web, crypto, and forensics when the challenge demands it.
+I am an IT enthusiast from Indonesia with a professional interest in
+system administration, computer networking, and cybersecurity.
 
-## Skills
+My focus is on understanding IT infrastructure, operating systems,
+and network technologies. I use this profile to document my learning
+and technical projects.
 
-- Binary exploitation — pwntools, pwndbg, gdb
-- Reverse engineering — Ghidra
-- Web exploitation — sqlmap, Burp Suite
-- Network scanning — nmap
-- Steganography — steghide, jsteg
-- Python scripting
-- Linux (Kali)
+---
 
-## Proficiency
+## Areas of Interest
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Capture_The_Flag-0D1117?style=for-the-badge&logoColor=00E5FF" />
-  <img src="https://img.shields.io/badge/Red_Teaming-B31312?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ghidra-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6F00?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/nmap-46841C?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/sqlmap-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/ffuf-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/gobuster-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/nuclei-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/steghide-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/jsteg-0D1117?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/BlackArch-0A0E14?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/CachyOS-3A8BED?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hack_The_Box-0D1117?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/MikroTik-293239?style=for-the-badge&logoColor=white" />
+| Area | Focus |
+|------|-------|
+| System Administration | Linux, Windows, and server environments |
+| Computer Networking | Network infrastructure and connectivity |
+| Cybersecurity | General security awareness and principles |
+| Automation | Python and Bash scripting |
+| Virtualization | Virtual machines and container environments |
+
+---
+
+## Technical Toolkit
+
+### Operating Systems
+
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
 </p>
 
-## Contact
+### Programming & Automation
 
-- GitHub: github.com/infiniti
-- Discord: infiniti
-- TryHackMe: active
-- CTFtime: soon
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+</p>
+
+### Infrastructure & Networking
+
+<p>
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/Packet_Tracer-005073?style=flat-square" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white" />
+  <img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white" />
+</p>
+
+---
+
+## Cisco Packet Tracer
+
+Cisco Packet Tracer is part of my networking learning toolkit for
+visualizing network infrastructure and exploring simulated environments.
+
+**Learning interests**
+
+- Network topology design
+- Networking fundamentals
+- Router and switch concepts
+- Network simulation and documentation
+
+[Cisco Networking Academy](https://www.netacad.com/)
+
+---
+
+## Connect
+
+<p>
+  <a href="https://github.com/hrazst-one">
+    <img src="https://img.shields.io/badge/GitHub-hrazst--one-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <sub>hrazst-one · IT Infrastructure · Systems · Networking</sub>
+</p>
